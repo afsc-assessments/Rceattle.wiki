@@ -1,6 +1,8 @@
 Potential workflow for building a hake cannibalism CEATTLE model
 I'd suggest the following steps for building the model in Rceattle:
-Single species (start here)
+
+**Single species (start here)**
+
 1. Use the the BS2017SS excel file (written from code below) as a basis to bridge to the new model.
 
 `library(Rceattle)`
@@ -23,8 +25,9 @@ Single species (start here)
 
 8. Fit in R and compare to the SS model
 
-Multi-species
+**Multi-species**
 This may depend on how the bioenergetics and diet data end up looking like!
+
 9. Update the bioenergetic parameterization on the bioenergetics_control and Pyrs (foraging days) sheets
 
 10. Update residual M1 on M1_base sheet if fixed (or can estimate by setting est_M1 != 0)

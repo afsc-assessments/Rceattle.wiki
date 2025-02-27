@@ -10,5 +10,6 @@ Branches are briefly described as follows.
 - time_varying_q_and_sel: The Holsman et al. (2016) model implemented in TMB/R with flexible data inputs via excel files. Includes time-varying selectivity and time-varying catchability. Analytical catchability/survey variance are also available and Kinzey and Punt (2009) parameterizations are also available. Also includes multiple additional suitability parameterizations to be estimated. Uses ceattle_v01_04.cpp
 
 **Two-sex models:**
-- time_varying_q_sel_2sex2: As above, but allows two-sex population models and comp data can either be jointly estimated or separately estimated for sexes. However, Kinzey and Punt (2009) parameterizations do not work. Uses ceattle_v01_06.cpp
-- master: As above. This is the most up to date and currently supported branch.
+- master: This is the most "stable" branch and was used for Wassermann et al. (2024).
+- dev: This branch is the most up to date and should be a starting point for further development. It incorporates environmental linkages on recruitment catchability, and has a few more features (e.g. dirichlet-multinom) than master.
+

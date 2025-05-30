@@ -2,7 +2,7 @@
 1. Add parameter to the cpp file in src/TMB
 2. Add parameter to 2-build_params_v2.R
 3. Add mapping function to 3-build_map.R
-4. Add phase to 6-fit_mod.R
+4. Add parameter to phase to 6-fit_mod.R
 5. (Optional) add random effect switch in 6-fit_mod.R
 6. Add info on switches to meta_data_names excel doc in inst/extdata and or roxygen in 6-fit_mod.R
 

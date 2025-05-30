@@ -18,6 +18,9 @@
 Below are some sample commits made using this specification —
 
 `feat(logging): added logs for failed signups`
+
 `fix(homepage): fixed image gallery`
+
 `test(homepage): updated tests`
+
 `docs(readme): added new logging table information`

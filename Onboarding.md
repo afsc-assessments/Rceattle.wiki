@@ -5,6 +5,7 @@ CEATTLE is a multi-species statistical catch-at-age model that fits to standard 
 Adams et al (2022) converted the model to TMB and generalized the model to fit any number of species, one/two sex, surveys, and fisheries with a variety of parameterizations for its application to groundfish in the Gulf of Alaska. Wassermann et al (2024) expanded the TMB model for its application for understanding cannibalism in Pacific hake. 
 
 **Software**
+
 [Rceattle](https://github.com/grantdadams/Rceattle/tree/dev_srr) is the TMB based R package used to run CEATTLE models. The “dev-name-change” branch is the most up to date and should be a starting point for further development. 
 
 Rceattle reads an excel file with data inputs and observation model specification (selectivity, catchability, etc) into R and then fits the model using R and TMB using the "fit_mod” function which has switches to specify the population model (recruitment, mortality, etc). The data file can also be written to excel then altered and read back in to R using “read_data” and “write_data”. The excel files have a meta-data sheet with specifics and I’ve slowly put together a [documentation](https://github.com/grantdadams/Rceattle/blob/dev/vignettes/Rceattle_documentation.Rmd) vignette. However the helper functions using “?” will be the most up to date.
@@ -13,11 +14,12 @@ The basis of Rceattle is the [TMB cpp](https://github.com/grantdadams/Rceattle/b
 
 The “fit_mod” function takes an Rceattle data object and fits the model and outputs an “Rceattle” model object. There are a number of wrapper functions to do MSE, simulation, diagnostics, plots, retrospectives, etc that take the “Rceattle” model object as an input.
 
-Getting started
+**Getting started**
 
 For getting started there is a [vignette](https://github.com/grantdadams/Rceattle/blob/dev/vignettes/Example%201%20-%20basics.qmd) on GitHub to walk through examples and a few different example models and applications in the [examples](https://github.com/grantdadams/Rceattle/tree/dev/examples) folder. 
 
 **Development**
+
 There are multiple branches for development. My approach has been that updates from the various dev branches are pushed to master once a project with the added developments has been completed.
 
 * master: This is the most "stable" branch and was used for Wassermann et al. (2024).
@@ -31,15 +33,18 @@ Development is ongoing and there are currently branches for CAAL and OSA that ar
 
 
 **Deprecated branches:**
+
 These only allow single-sex models.
 - ceattle_classic: The original Holsman et al. (2016) model implemented in TMB/R. Uses ceattle_v01_02.cpp
 - ceattle_classic_reorganized: The original Holsman et al. (2016) model implemented in TMB/R but allowing more flexible data inputs via excel files. Also includes multiple additional suitability parameterizations to be estimated. Uses ceattle_v01_04.cpp
 
 
 **Pacific hake implementation**
+
 Pacific hake is one of the most valuable fisheries on the US West Coast and is one of the most abundant predators. The original interest in a CEATTLE model for hake was to explore their role in the California Current Ecosystem food web, with a specific interest in cannibalism. The code for the hake implementation is [on GitHub](https://github.com/sowasser/hake-CEATTLE) and the diet data are stored in the [California Current Trophic Database](https://oceanview.pfeg.noaa.gov/cctd/). The majority of the code was developed by Sophia Wassermann, so get in touch with her if you have questions. Further development of the model is of interest to the [Joint Technical Committee of the Pacific Hake/Whiting Treaty](https://www.fisheries.noaa.gov/west-coast/laws-policies/pacific-hake-whiting-treaty), both as part of the ‘ecosystem considerations’ portion of the assessment and to inform age- and time-varying estimates of natural mortality. 
 
 **Other implementations**
+
 There are a few toy implementations of single-species models in Rceattle in [Rceattle-models](https://github.com/grantdadams/Rceattle-models) (note, some may need to be updated with recent package updates). 
 
 The GOA arrowtooth assessment is found [here](https://github.com/grantdadams/GOA-ATF-ESP)

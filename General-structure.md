@@ -1,6 +1,6 @@
 **Inputs**
 
-The package relies on reading in excel files different standard fishery dependent/indepedent data and bioenergetics/diet data on each sheet (the first sheet is documentation). I've attached the single species Bering model excel file that has the data for Cod, Pollock, and Arrowtooth together `data(BS2017SS)`. The `write_data` function on line 27 of the BSAI example outputs that as well because the 2016 data are saved internally in the package. 
+The package relies on list of data.frames and vectors describing the data and model switches. Data can be stored/created as a list from scratch, from an excel file read in using `read_data`, or from data-sets included in the package. Examples include the single species Bering model that has the data for Cod, Pollock, and Arrowtooth together in `data(BS2017SS)`. The `write_data` function will write those data to an excel file with associated meta data.
 
 
 **Parameterization**

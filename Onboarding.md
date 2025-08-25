@@ -8,9 +8,9 @@ Adams et al (2022) converted the model to TMB and generalized the model to fit a
 
 [Rceattle](https://github.com/grantdadams/Rceattle/tree/dev_srr) is the TMB based R package used to run CEATTLE models. The “dev-name-change” branch is the most up to date and should be a starting point for further development. 
 
-Rceattle reads an excel file with data inputs and observation model specification (selectivity, catchability, etc) into R as a list of data.frames and vectors. Rceattle uses the data list to fit models using R and TMB using the "fit_mod” function which has switches to specify the population model (recruitment, mortality, etc). The data file can also be written to excel then altered and read back in to R using “read_data” and “write_data”. The excel files have a meta-data sheet with specifics and I’ve slowly put together a [documentation](https://github.com/grantdadams/Rceattle/blob/dev/vignettes/Rceattle_documentation.Rmd) vignette. However the helper functions using “?” will be the most up to date.
+**Inputs:** Rceattle reads an excel file with data inputs and observation model specification (selectivity, catchability, etc) into R as a list of data.frames and vectors. Rceattle uses the data list to fit models using R and TMB using the "fit_mod” function which has switches to specify the population model (recruitment, mortality, etc). The data file can also be written to excel then altered and read back in to R using “read_data” and “write_data”. The excel files have a meta-data sheet with specifics and I’ve slowly put together a [documentation](https://github.com/grantdadams/Rceattle/blob/dev/vignettes/Rceattle_documentation.Rmd) vignette. However the helper functions using “?” will be the most up to date.
 
-The basis of Rceattle is the [TMB cpp](https://github.com/grantdadams/Rceattle/blob/dev/src/TMB/ceattle_v01_11.cpp) file that contains the model equations and likelihood functions. The cpp file is designed to fit any number of species, surveys, and fisheries and is able to fit one and two sex models in single-species or multi-species mode. Rceattle relies heavily on the [map](https://github.com/grantdadams/Rceattle/blob/dev/R/3a-build_map.R) function to turn on and off parameters for different model parameterizations. For example, estimation of time-varying selectivity deviates will be turned off and fixed to the default value of 0 if time varying selectivity is not selected in the “fleet_control” excel sheet.
+**Model code:** The basis of Rceattle is the [TMB cpp](https://github.com/grantdadams/Rceattle/blob/dev/src/TMB/ceattle_v01_11.cpp) file that contains the model equations and likelihood functions. The cpp file is designed to fit any number of species, surveys, and fisheries and is able to fit one and two sex models in single-species or multi-species mode. Rceattle relies heavily on the [map](https://github.com/grantdadams/Rceattle/blob/dev/R/3a-build_map.R) function to turn on and off parameters for different model parameterizations. For example, estimation of time-varying selectivity deviates will be turned off and fixed to the default value of 0 if time varying selectivity is not selected in the “fleet_control” excel sheet.
 
 The “fit_mod” function takes an Rceattle data object and fits the model and outputs an “Rceattle” model object. There are a number of wrapper functions to do MSE, simulation, diagnostics, plots, retrospectives, etc that take the “Rceattle” model object as an input.
 
@@ -23,13 +23,12 @@ For getting started there is a [vignette](https://github.com/grantdadams/Rceattl
 There are multiple branches for development. My approach has been that updates from the various dev branches are pushed to master once a project with the added developments has been completed.
 
 * master: This is the most "stable" branch and was used for Wassermann et al. (2024).
-* dev branch is the most up to date version and includes additional stock-recruit environmental models, environmental catchability models, and a more unified naming framework. 
 * The RTMB branch is an RTMB implementation of the dev branch. 
 * “Dev-name-change” is the dev branch with more documentation and cleaner code.
 
 Any new branches for development should be branched from the “dev-name-change” branch.  For adding spatial components, the sex dimension could be converted to “group” and a transition matrix used.
 
-Development is ongoing and there are currently branches for CAAL and OSA that are in progress and will be pushed to dev-name-change and master. If anything doesn’t work please do a pull request, post an issue, or just let Grant know!
+Development is ongoing and there are currently branches for CAAL and RTMB that are in progress and will be pushed to dev-name-change and master. If anything doesn’t work please do a pull request, post an issue, or just let Grant know!
 
 
 **Deprecated branches:**

@@ -12,6 +12,6 @@ The entire model is written on a single TMB script in the [src/TMB](https://gith
 **Changing data**
 1. Change data in cpp in [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB)
 2. Update [read_write_excel_data.R](https://github.com/grantdadams/Rceattle/blob/master/R/0-read_write_excel_data.R) R script in the "R" folder
-3. Adjust data checks in `[data_check.R](https://github.com/grantdadams/Rceattle/blob/master/R/4-data_check.R)` R script in the "R" folder
-4. Add data function to `[rearrange_data.R](https://github.com/grantdadams/Rceattle/blob/master/R/5-rearrange_data.R)` R script in the "R" folder if the data need to be rearranged for input into TMB
+3. Adjust data checks in [data_check.R](https://github.com/grantdadams/Rceattle/blob/master/R/4-data_check.R) R script in the "R" folder
+4. Add data function to [rearrange_data.R](https://github.com/grantdadams/Rceattle/blob/master/R/5-rearrange_data.R) R script in the "R" folder if the data need to be rearranged for input into TMB
 5. Add info to meta_data_names excel doc in [inst/extdata](https://github.com/grantdadams/Rceattle/tree/master/inst/extdata) and/or roxygen in `fit_mod.R`

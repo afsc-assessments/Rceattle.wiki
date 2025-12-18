@@ -2,9 +2,11 @@ Welcome to the Rceattle wiki!
 
 This page describes the general model workflow and steps required for updating the model/codebase.
 
-**Inputs**
+**Workflow**
 
-The package relies on list of data.frames and vectors describing the data and model switches. Data can be stored/created as a list from scratch, from an excel file read in using `read_data`, or from data-sets included in the package. Examples include the single species Bering model that has the data for Cod, Pollock, and Arrowtooth together in `data(BS2017SS)`. The `write_data` function will write those data to an excel file with associated meta data.
+The package relies on list of `data.frames` and vectors describing the data and observation model parameterization. The `fit_mod` function is used to fit the model, with the list of data and population model specifications (i.e. switches) are inputs/arguments of the function.
+
+* Data can be created as a list from scratch, from an excel file read in using `read_data`, or from modified data-sets included in the package. Examples include the single species Bering model that has the data for Cod, Pollock, and Arrowtooth together in `data(BS2017SS)`. The `write_data` function will write those data to an excel file with associated meta data.
 
 
 **Parameterization**

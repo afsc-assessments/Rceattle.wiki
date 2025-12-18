@@ -1,5 +1,5 @@
 **Model parameterization**
-The entire model is written on a single TMB script in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. See the index at the top for general organization. The model is ran using the `fit_mod` found in the [R/fit_mod.R](https://github.com/grantdadams/Rceattle/blob/master/R/6-fit_mod.R) script, which calls sub functions to build the parameter object, map object, and prepare the data for estimation in TMB.
+The entire model (observation model, population model, and likelihood equations) is written on a single TMB script in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. See the index at the top of the C++ file for general organization. The model is ran using the `fit_mod` found in the [R/fit_mod.R](https://github.com/grantdadams/Rceattle/blob/master/R/6-fit_mod.R) script, which calls sub functions to build the parameter object, map object, and prepare the data for estimation in TMB.
 
 **Adding a new parameter**
 1. Add parameter to the cpp file in src/TMB

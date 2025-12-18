@@ -1,5 +1,5 @@
 **Model parameterization**
-The entire model (observation model, population model, and likelihood equations) is written on a single TMB script in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. See the index at the top of the C++ file for general organization. The model is ran using the `fit_mod` found in the [R/fit_mod.R](https://github.com/grantdadams/Rceattle/blob/master/R/6-fit_mod.R) script, which calls sub functions to build the parameter object, map object, and prepare the data for estimation in TMB.
+The entire model (observation model, population model, and likelihood equations) is written on a single C++ TMB script in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. See the index at the top of the C++ file for general organization. The model is ran using the `fit_mod` found in the [R/fit_mod.R](https://github.com/grantdadams/Rceattle/blob/master/R/6-fit_mod.R) script, which calls sub functions to build the parameter object, map object, and prepare the data for estimation in TMB.
 
 **Adding a new parameter**
 1. Add parameter to the cpp file in src/TMB
@@ -15,3 +15,6 @@ The entire model (observation model, population model, and likelihood equations)
 3. Adjust data checks in [data_check.R](https://github.com/grantdadams/Rceattle/blob/master/R/4-data_check.R) R script in the "R" folder
 4. Add data function to [rearrange_data.R](https://github.com/grantdadams/Rceattle/blob/master/R/5-rearrange_data.R) R script in the "R" folder if the data need to be rearranged for input into TMB
 5. Add info to meta_data_names excel doc in [inst/extdata](https://github.com/grantdadams/Rceattle/tree/master/inst/extdata) and/or roxygen in `fit_mod.R`
+
+**Changing model likelihood**
+The model likelihood is coded at the end of C++ TMB script in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. The likelihood components are organized in the `jnll_comp` object by species, fleet, and likelihood component.

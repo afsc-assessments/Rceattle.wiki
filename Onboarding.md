@@ -27,9 +27,9 @@ There are multiple branches for development. My approach has been that updates f
 * The [dev-RTMB](https://github.com/grantdadams/Rceattle/tree/dev-RTMB) branch is an RTMB implementation of the [depricated-ICES2024-and-CJFAS2025](https://github.com/grantdadams/Rceattle/tree/depricated-ICES2024-and-CJFAS2025) branch. 
 * [dev-DSEM](https://github.com/grantdadams/Rceattle/tree/dev-DSEM) is the master branch with DSEM-linked recruitment.
 
-Any new branches for development should be branched from the “dev-name-change” branch.  For adding spatial components, the sex dimension could be converted to “group” and a transition matrix used.
+Any new branches for development should be branched from the “master” branch.  For adding spatial components, the sex dimension could be converted to “group” and a transition matrix used.
 
-Development is ongoing and there are currently branches for CAAL and RTMB that are in progress and will be pushed to dev-name-change and master. If anything doesn’t work please do a pull request, post an issue, or just let Grant know!
+Development is ongoing and there are currently branches for CAAL and RTMB that are in progress and will be pushed to master. If anything doesn’t work please do a pull request, post an issue, or just let Grant know!
 
 
 **Deprecated branches:**

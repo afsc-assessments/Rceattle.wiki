@@ -10,7 +10,7 @@ The entire model (observation model, population model, and likelihood equations)
 6. Add info on switches to meta_data_names excel doc in inst/extdata and or roxygen in `fit_mod.R`
 
 **Changing data**
-1. Change data in cpp in [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB)
+1. Change data inputs on the cpp file in [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB)
 2. Update [read_write_excel_data.R](https://github.com/grantdadams/Rceattle/blob/master/R/0-read_write_excel_data.R) R script in the "R" folder
 3. Adjust data checks in [data_check.R](https://github.com/grantdadams/Rceattle/blob/master/R/4-data_check.R) R script in the "R" folder
 4. Add data function to [rearrange_data.R](https://github.com/grantdadams/Rceattle/blob/master/R/5-rearrange_data.R) R script in the "R" folder if the data need to be rearranged for input into TMB

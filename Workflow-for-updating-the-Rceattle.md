@@ -17,4 +17,4 @@ The entire model (observation model, population model, and likelihood equations)
 5. Add info to meta_data_names excel doc in [inst/extdata](https://github.com/grantdadams/Rceattle/tree/master/inst/extdata) and/or roxygen in `fit_mod.R`
 
 **Changing model likelihood**
-The model likelihood is coded at the [end of C++ TMB script (https://github.com/grantdadams/Rceattle/blob/cea73c6acfcf386358369e49b51f686fa2af592e/src/TMB/ceattle_v01_11.cpp#L3314) in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. The likelihood components are organized in the `jnll_comp` object by species, fleet, and likelihood component.
+The model likelihood is coded at the [end of C++ TMB script](https://github.com/grantdadams/Rceattle/blob/cea73c6acfcf386358369e49b51f686fa2af592e/src/TMB/ceattle_v01_11.cpp#L3314) in the [src/TMB](https://github.com/grantdadams/Rceattle/tree/master/src/TMB) folder. The likelihood components are organized in the `jnll_comp` object by species, fleet, and likelihood component.

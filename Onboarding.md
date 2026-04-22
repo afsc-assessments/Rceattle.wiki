@@ -23,13 +23,13 @@ For getting started there is a [vignette](https://github.com/grantdadams/Rceattl
 There are multiple branches for development. My approach has been that updates from the various dev branches are pushed to master once a project with the added developments has been completed.
 
 * [master](https://github.com/grantdadams/Rceattle): This is the most "stable" and documented branch.
-* The [dev](https://github.com/grantdadams/Rceattle/tree/dev-CAAL) branch introduces internal growth estimation and conditional-age-at-length data and is currently. It also includes extensive testing. All dev branches should go here.
+* The [dev](https://github.com/grantdadams/Rceattle/tree/dev-CAAL) branch introduces internal growth estimation and conditional-age-at-length data and is currently the most up to date. It also includes extensive testing. All development should go from here.
 * The [dev-RTMB](https://github.com/grantdadams/Rceattle/tree/dev-RTMB) branch is an RTMB implementation of the [depricated-ICES2024-and-CJFAS2025](https://github.com/grantdadams/Rceattle/tree/depricated-ICES2024-and-CJFAS2025) branch. 
-* [dev-DSEM](https://github.com/grantdadams/Rceattle/tree/dev-DSEM) is the master branch with DSEM-linked recruitment.
+* [dev-DSEM](https://github.com/grantdadams/Rceattle/tree/dev-DSEM) is the "dev" branch with DSEM-linked recruitment.
 
 Any new branches for development should be branched from the “dev” branch and then merged back into dev.  For adding spatial components, the sex dimension could be converted to “group” and a transition matrix used.
 
-Development is ongoing and there are currently branches for CAAL and RTMB that are in progress and will be pushed to dev. If anything doesn’t work please do a pull request, post an issue, or just let Grant know!
+Development is ongoing and any updates will be pushed to dev. If anything doesn’t work please do a pull request, post an issue, or just let Grant know!
 
 
 **Deprecated branches:**
